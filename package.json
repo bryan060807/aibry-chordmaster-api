@@ -1,0 +1,28 @@
+{
+  "name": "aibry-chordmaster-backend",
+  "version": "1.0.0",
+  "description": "AIBRY ChordMaster shared backend with PostgreSQL storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "aibry",
+    "chordmaster",
+    "express",
+    "postgres"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "prisma": "^7.5.0"
+  }
+}
