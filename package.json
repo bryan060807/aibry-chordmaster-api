@@ -28,6 +28,6 @@
     "pg": "^8.20.0"
   },
   "devDependencies": {
-    "prisma": "^7.5.0"
+    "prisma": "^7.9.1"
   }
 }
